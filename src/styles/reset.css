@@ -8,3 +8,8 @@ body, ul, li, p{
 body{
     margin-bottom: 100px;
 }
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
