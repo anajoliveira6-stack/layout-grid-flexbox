@@ -1,0 +1,21 @@
+{
+  "name": "layout-grid-flexbox",
+  "version": "1.0.0",
+  "description": "layout utilizando o display flex e display grid em conjunto.",
+  "keywords": [
+    "display-felx",
+    "display-grid",
+    "responsividade",
+    "lobos."
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/repositorio"
+  },
+  "license": "ISC",
+  "author": "Ana Julia",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
